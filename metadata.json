@@ -1,0 +1,6 @@
+{
+  "name": "HaatFlow AI",
+  "description": "Bilingual (Bangla, Banglish & English) AI-Native Social Commerce Operating System for Bangladeshi Facebook & WhatsApp Sellers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
